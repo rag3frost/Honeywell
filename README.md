@@ -27,7 +27,10 @@ EnergyPlus (5-zone office, live co-sim) ──sensor summary──▶ MCP tool s
 |---|---|---|---|
 | Baseline (stock schedules) | 1099.9 kWh | — | 0 |
 | Rule controller | 1007.5 kWh | **−8.4%** | 0 |
-| AI loop (qwen2.5:7b) | 577.3 kWh | **−47.5%** | 0 |
+| AI loop (qwen2.5:7b) | 1008.1 kWh | **−8.3%** | 0 |
+
+The AI loop matches the rule controller (within 0.1%) rather than beating it; both cut
+energy by about 8% with no comfort violations. Totals are from `data/*.csv`.
 
 Every kWh number is validated against EnergyPlus's own tabular end-use report (within 0.1%).
 
